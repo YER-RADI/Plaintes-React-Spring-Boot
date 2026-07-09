@@ -1,0 +1,90 @@
+:root {
+  --bg: #f4f6fb;
+}
+
+body {
+  background: var(--bg);
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-card {
+  position: relative;
+  color: #fff;
+  border-radius: 0.75rem;
+  padding: 1.25rem 1.25rem 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.stat-icon {
+  position: absolute;
+  right: 0.9rem;
+  bottom: 0.7rem;
+  font-size: 2.4rem;
+  opacity: 0.35;
+}
+
+.badge-en_cours { background-color: #f59e0b; color: #fff; }
+.badge-resolue { background-color: #10b981; color: #fff; }
+.badge-fermee { background-color: #6b7280; color: #fff; }
+
+.badge-basse { background-color: #9ca3af; color: #fff; }
+.badge-normale { background-color: #3b82f6; color: #fff; }
+.badge-haute { background-color: #f97316; color: #fff; }
+.badge-urgente { background-color: #ef4444; color: #fff; }
+
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a56db, #1e293b);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 1rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.sidebar {
+  width: 240px;
+  background: #111827;
+  color: #e5e7eb;
+  min-height: 100vh;
+}
+
+.sidebar a {
+  color: #cbd5e1;
+  text-decoration: none;
+  display: block;
+  padding: 0.6rem 1.2rem;
+  border-left: 3px solid transparent;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  border-left-color: #3b82f6;
+}
+
+.main-content {
+  flex: 1;
+  padding: 1.75rem;
+}
+
+.notif-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ef4444;
+  display: inline-block;
+  margin-left: 4px;
+}
